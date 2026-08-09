@@ -1,223 +1,221 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="bpaas-design-system" content="midnight-glass">
-    <meta name="bpaas-design-theme" content="kr-midnight-glass">
-    <title>합정 셔츠룸 모음 — 상세 정보 및 지역 시그널</title>
-    <meta name="description" content="합정 셔츠룸 모음에 대한 상세 정보, 지역 특성, 방문 시 확인할 점을 안내합니다. 처음 방문하는 분도 편하게 읽을 수 있는 친절한 구성입니다.">
-    <meta name="keywords" content="합정 셔츠룸 모음, 합정 셔츠룸 정보, 합정 셔츠룸 상세, 지역별 셔츠룸 특징">
-    <link rel="canonical" href="https://hapjeong-review-note.program-school.online/about.html">
-    <meta property="og:title" content="합정 셔츠룸 모음 — 상세 정보 및 지역 시그널">
-    <meta property="og:description" content="합정 셔츠룸 모음에 대한 상세 정보, 지역 특성, 방문 시 확인할 점을 안내합니다. 처음 방문하는 분도 편하게 읽을 수 있는 친절한 구성입니다.">
-    <meta property="og:url" content="https://hapjeong-review-note.program-school.online/about.html">
-    <style>
-        body {
-            margin: 0;
-            padding: 0;
-            background: #0a0a0a;
-            color: #e0e0e0;
-            font-family: 'Pretendard', 'Apple SD Gothic Neo', sans-serif;
-            line-height: 1.7;
-            -webkit-font-smoothing: antialiased;
-        }
-        .x-wrap-j4qe {
-            max-width: 860px;
-            margin: 0 auto;
-            padding: 2.5rem 2rem 4rem;
-            background: rgba(12, 12, 20, 0.85);
-            backdrop-filter: blur(28px);
-            -webkit-backdrop-filter: blur(28px);
-            border-left: 1px solid rgba(255, 255, 255, 0.04);
-            border-right: 1px solid rgba(255, 255, 255, 0.04);
-            box-shadow: 0 0 60px rgba(0, 0, 0, 0.7);
-            min-height: 100vh;
-        }
-        nav.nav-present {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 1.2rem;
-            margin-bottom: 3.5rem;
-            padding-bottom: 1.4rem;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-            font-size: 0.95rem;
-            letter-spacing: 0.02em;
-        }
-        nav.nav-present a {
-            color: #9a9abf;
-            text-decoration: none;
-            transition: color 0.25s ease, text-shadow 0.25s ease;
-            font-weight: 400;
-        }
-        nav.nav-present a:hover {
-            color: #f0e6d2;
-            text-shadow: 0 0 12px rgba(210, 180, 140, 0.4);
-        }
-        nav.nav-present a.active-page {
-            color: #d4af7a;
-            font-weight: 600;
-            border-bottom: 2px solid #d4af7a;
-            padding-bottom: 0.2rem;
-        }
-        .t-foot-efzf {
-            margin-top: 3.5rem;
-            padding-top: 1.8rem;
-            border-top: 1px solid rgba(255, 255, 255, 0.07);
-            font-size: 0.85rem;
-            color: #6b6b8a;
-            text-align: center;
-            letter-spacing: 0.03em;
-        }
-        .k-side-wn9k {
-            background: rgba(20, 20, 32, 0.7);
-            border: 1px solid rgba(255, 255, 255, 0.06);
-            border-radius: 18px;
-            padding: 2rem 1.8rem;
-            margin: 2.8rem 0;
-            backdrop-filter: blur(16px);
-            -webkit-backdrop-filter: blur(16px);
-        }
-        .k-side-wn9k h2 {
-            margin-top: 0;
-            font-size: 1.35rem;
-            font-weight: 500;
-            color: #d4af8c;
-            letter-spacing: 0.03em;
-        }
-        .k-side-wn9k p {
-            color: #bebed6;
-            font-size: 0.98rem;
-            line-height: 1.75;
-        }
-        .m-txt-5bga {
-            display: inline-block;
-            background: rgba(210, 175, 120, 0.09);
-            border: 1px solid rgba(210, 175, 120, 0.25);
-            border-radius: 28px;
-            padding: 0.45rem 1.4rem;
-            font-size: 0.9rem;
-            color: #d4a574;
-            text-decoration: none;
-            transition: all 0.3s ease;
-            letter-spacing: 0.02em;
-            backdrop-filter: blur(6px);
-            -webkit-backdrop-filter: blur(6px);
-        }
-        .m-txt-5bga:hover {
-            background: rgba(210, 175, 120, 0.18);
-            border-color: rgba(210, 175, 120, 0.5);
-            box-shadow: 0 0 24px rgba(210, 160, 100, 0.25);
-            color: #f5e0c0;
-        }
-        h1 {
-            font-size: 2.3rem;
-            font-weight: 400;
-            color: #f0e2d0;
-            margin-bottom: 1rem;
-            letter-spacing: 0.04em;
-            line-height: 1.3;
-        }
-        h2.content-sub {
-            font-size: 1.5rem;
-            font-weight: 400;
-            color: #d6c0a8;
-            margin-top: 2.8rem;
-            margin-bottom: 1rem;
-            border-left: 4px solid rgba(210, 170, 120, 0.5);
-            padding-left: 1.1rem;
-            letter-spacing: 0.03em;
-        }
-        p {
-            margin: 0 0 1.4rem;
-            font-size: 1rem;
-            color: #cdcddf;
-        }
-        ul, ol {
-            margin: 0.6rem 0 1.6rem 1.4rem;
-            color: #cdcddf;
-        }
-        li {
-            margin-bottom: 0.5rem;
-        }
-        .highlight-card {
-            background: rgba(20, 20, 32, 0.6);
-            border-radius: 14px;
-            padding: 1.4rem 1.6rem;
-            margin: 1.8rem 0;
-            border-left: 3px solid #d4a574;
-        }
-        @media (max-width: 768px) {
-            .x-wrap-j4qe {
-                padding: 1.8rem 1.2rem 3rem;
-            }
-            h1 {
-                font-size: 1.8rem;
-            }
-            .k-side-wn9k {
-                padding: 1.4rem 1.2rem;
-            }
-            nav.nav-present {
-                gap: 0.9rem;
-                font-size: 0.85rem;
-            }
-        }
-    </style>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>합정 셔츠룸 모음 — 상세 정보 및 지역 시그널</title>
+ <meta name="description" content="합정 셔츠룸 모음에 대한 상세 정보, 지역 특성, 방문 시 확인할 점을 안내합니다. 처음 방문하는 분도 편하게 읽을 수 있는 친절한 구성입니다.">
+ <meta name="keywords" content="합정 셔츠룸 모음, 합정 셔츠룸 정보, 합정 셔츠룸 상세, 지역별 셔츠룸 특징">
+ <link rel="canonical" href="https://hapjeong-review-note.program-school.online/about.html">
+ <meta property="og:title" content="합정 셔츠룸 모음 — 상세 정보 및 지역 시그널">
+ <meta property="og:description" content="합정 셔츠룸 모음에 대한 상세 정보, 지역 특성, 방문 시 확인할 점을 안내합니다. 처음 방문하는 분도 편하게 읽을 수 있는 친절한 구성입니다.">
+ <meta property="og:url" content="https://hapjeong-review-note.program-school.online/about.html">
+ <style>
+ body {
+ margin: 0;
+ padding: 0;
+ background: #0a0a0a;
+ color: #e0e0e0;
+ font-family: 'Pretendard', 'Apple SD Gothic Neo', sans-serif;
+ line-height: 1.7;
+ -webkit-font-smoothing: antialiased;
+ }
+ .x-wrap-j4qe {
+ max-width: 860px;
+ margin: 0 auto;
+ padding: 2.5rem 2rem 4rem;
+ background: rgba(12, 12, 20, 0.85);
+ backdrop-filter: blur(28px);
+ -webkit-backdrop-filter: blur(28px);
+ border-left: 1px solid rgba(255, 255, 255, 0.04);
+ border-right: 1px solid rgba(255, 255, 255, 0.04);
+ box-shadow: 0 0 60px rgba(0, 0, 0, 0.7);
+ min-height: 100vh;
+ }
+ nav.nav-present {
+ display: flex;
+ flex-wrap: wrap;
+ gap: 1.2rem;
+ margin-bottom: 3.5rem;
+ padding-bottom: 1.4rem;
+ border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+ font-size: 0.95rem;
+ letter-spacing: 0.02em;
+ }
+ nav.nav-present a {
+ color: #9a9abf;
+ text-decoration: none;
+ transition: color 0.25s ease, text-shadow 0.25s ease;
+ font-weight: 400;
+ }
+ nav.nav-present a:hover {
+ color: #f0e6d2;
+ text-shadow: 0 0 12px rgba(210, 180, 140, 0.4);
+ }
+ nav.nav-present a.active-page {
+ color: #d4af7a;
+ font-weight: 600;
+ border-bottom: 2px solid #d4af7a;
+ padding-bottom: 0.2rem;
+ }
+ .t-foot-efzf {
+ margin-top: 3.5rem;
+ padding-top: 1.8rem;
+ border-top: 1px solid rgba(255, 255, 255, 0.07);
+ font-size: 0.85rem;
+ color: #6b6b8a;
+ text-align: center;
+ letter-spacing: 0.03em;
+ }
+ .k-side-wn9k {
+ background: rgba(20, 20, 32, 0.7);
+ border: 1px solid rgba(255, 255, 255, 0.06);
+ border-radius: 18px;
+ padding: 2rem 1.8rem;
+ margin: 2.8rem 0;
+ backdrop-filter: blur(16px);
+ -webkit-backdrop-filter: blur(16px);
+ }
+ .k-side-wn9k h2 {
+ margin-top: 0;
+ font-size: 1.35rem;
+ font-weight: 500;
+ color: #d4af8c;
+ letter-spacing: 0.03em;
+ }
+ .k-side-wn9k p {
+ color: #bebed6;
+ font-size: 0.98rem;
+ line-height: 1.75;
+ }
+ .m-txt-5bga {
+ display: inline-block;
+ background: rgba(210, 175, 120, 0.09);
+ border: 1px solid rgba(210, 175, 120, 0.25);
+ border-radius: 28px;
+ padding: 0.45rem 1.4rem;
+ font-size: 0.9rem;
+ color: #d4a574;
+ text-decoration: none;
+ transition: all 0.3s ease;
+ letter-spacing: 0.02em;
+ backdrop-filter: blur(6px);
+ -webkit-backdrop-filter: blur(6px);
+ }
+ .m-txt-5bga:hover {
+ background: rgba(210, 175, 120, 0.18);
+ border-color: rgba(210, 175, 120, 0.5);
+ box-shadow: 0 0 24px rgba(210, 160, 100, 0.25);
+ color: #f5e0c0;
+ }
+ h1 {
+ font-size: 2.3rem;
+ font-weight: 400;
+ color: #f0e2d0;
+ margin-bottom: 1rem;
+ letter-spacing: 0.04em;
+ line-height: 1.3;
+ }
+ h2.content-sub {
+ font-size: 1.5rem;
+ font-weight: 400;
+ color: #d6c0a8;
+ margin-top: 2.8rem;
+ margin-bottom: 1rem;
+ border-left: 4px solid rgba(210, 170, 120, 0.5);
+ padding-left: 1.1rem;
+ letter-spacing: 0.03em;
+ }
+ p {
+ margin: 0 0 1.4rem;
+ font-size: 1rem;
+ color: #cdcddf;
+ }
+ ul, ol {
+ margin: 0.6rem 0 1.6rem 1.4rem;
+ color: #cdcddf;
+ }
+ li {
+ margin-bottom: 0.5rem;
+ }
+ .highlight-card {
+ background: rgba(20, 20, 32, 0.6);
+ border-radius: 14px;
+ padding: 1.4rem 1.6rem;
+ margin: 1.8rem 0;
+ border-left: 3px solid #d4a574;
+ }
+ @media (max-width: 768px) {
+ .x-wrap-j4qe {
+ padding: 1.8rem 1.2rem 3rem;
+ }
+ h1 {
+ font-size: 1.8rem;
+ }
+ .k-side-wn9k {
+ padding: 1.4rem 1.2rem;
+ }
+ nav.nav-present {
+ gap: 0.9rem;
+ font-size: 0.85rem;
+ }
+ }
+ </style>
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary">
 </head>
 <body>
-    <div class="x-wrap-j4qe">
-        <nav class="nav-present" aria-label="메인 네비게이션">
-            <a href="https://hapjeong-review-note.program-school.online">홈</a>
-            <a href="https://hapjeong-review-note.program-school.online/compare">비교</a>
-            <a href="https://hapjeong-review-note.program-school.online/info" class="active-page">정보</a>
-            <a href="https://hapjeong-review-note.program-school.online/faq">FAQ</a>
-        </nav>
+ <div class="x-wrap-j4qe">
+ <nav class="nav-present" aria-label="메인 네비게이션">
+ <a href="https://hapjeong-review-note.program-school.online">홈</a>
+ <a href="https://hapjeong-review-note.program-school.online/compare">비교</a>
+ <a href="https://hapjeong-review-note.program-school.online/info" class="active-page">정보</a>
+ <a href="https://hapjeong-review-note.program-school.online/faq">FAQ</a>
+ </nav>
 
-        <main>
-            <h1>합정 셔츠룸 모음 — 상세 정보와 지역 시그널</h1>
-            <p>합정동은 홍대와 상수 사이에 끼어 있으면서도 완전히 다른 결을 가진 동네예요. 낮에는 카페와 팝업스토어, 밤이면 조용하면서도 취향 뚜렷한 공간들이 하나둘 불을 켜죠. 합정 셔츠룸 모음을 이야기할 때도 이 지역 특유의 분위기가 그대로 녹아 들어 있어요. 번화가처럼 요란하지 않으면서도, 디테일을 챙긴 공간들이 많다는 인상을 받았습니다.</p>
-            <p>처음 방문하는 분들이 가장 궁금해하는 건 결국 ‘어떤 기준으로 선택해야 하는가’예요. 거리, 시간대, 함께 오는 인원 수, 그리고 음악이나 대화 같은 분위기 요소까지 고려하면 선택지가 꽤 달라져요. 이 페이지에서는 합정 셔츠룸 모음에 대한 상세 정보를 지역 시그널 중심으로 풀어보려고 합니다. 방문 전에 한 번쯤 체크하면 좋을 지점들을 순서대로 정리했어요.</p>
+ <main>
+ <h1>합정 셔츠룸 모음 — 상세 정보와 지역 시그널</h1>
+ <p>합정동은 홍대와 상수 사이에 끼어 있으면서도 완전히 다른 결을 가진 동네예요. 낮에는 카페와 팝업스토어, 밤이면 조용하면서도 취향 뚜렷한 공간들이 하나둘 불을 켜죠. 합정 셔츠룸 모음을 이야기할 때도 이 지역 특유의 분위기가 그대로 녹아 들어 있어요. 번화가처럼 요란하지 않으면서도, 디테일을 챙긴 공간들이 많다는 인상을 받았습니다.</p>
+ <p>처음 방문하는 분들이 가장 궁금해하는 건 결국 ‘어떤 기준으로 선택해야 하는가’예요. 거리, 시간대, 함께 오는 인원 수, 그리고 음악이나 대화 같은 분위기 요소까지 고려하면 선택지가 꽤 달라져요. 이 페이지에서는 합정 셔츠룸 모음에 대한 상세 정보를 지역 시그널 중심으로 풀어보려고 합니다. 방문 전에 한 번쯤 체크하면 좋을 지점들을 순서대로 정리했어요.</p>
 
-            <div class="k-side-wn9k">
-                <h2>지역 시그널 — 합정동이 주는 힌트</h2>
-                <p>합정역 3번 출구에서 도보 5분 이내 골목들은 대부분이 저층 건물 사이로 작은 간판들이 박혀 있는 구조입니다. 셔츠룸 역시 이런 골목 패치워크에 자연스럽게 녹아 있어요. 주말보다는 평일 저녁, 특히 화-목 사이에 방문하면 공간의 디테일을 조금 더 여유롭게 느낄 수 있어요. 지역 시그널을 읽는 것만으로도 방문 전 기대치를 잘 설정할 수 있습니다.</p>
-                <p>합정은 유독 ‘걸어서 이동하기 좋은’ 동선을 가지고 있어요. 합정역에서 상수역 쪽으로 이어지는 길, 혹은 망원 방면으로 빠지는 산책로도 가까워서 방문 전후로 시간을 낭비하지 않는 느낌입니다. 이런 지리적 특성은 셔츠룸 선택에도 영향을 줘요. 약속 시간보다 조금 일찍 도착해 근처에서 분위기를 예열할 수 있다는 점이 꽤 매력적이거든요.</p>
-            </div>
+ <div class="k-side-wn9k">
+ <h2>지역 시그널 — 합정동이 주는 힌트</h2>
+ <p>합정역 3번 출구에서 도보 5분 이내 골목들은 대부분이 저층 건물 사이로 작은 간판들이 박혀 있는 구조입니다. 셔츠룸 역시 이런 골목 패치워크에 자연스럽게 녹아 있어요. 주말보다는 평일 저녁, 특히 화-목 사이에 방문하면 공간의 디테일을 조금 더 여유롭게 느낄 수 있어요. 지역 시그널을 읽는 것만으로도 방문 전 기대치를 잘 설정할 수 있습니다.</p>
+ <p>합정은 유독 ‘걸어서 이동하기 좋은’ 동선을 가지고 있어요. 합정역에서 상수역 쪽으로 이어지는 길, 혹은 망원 방면으로 빠지는 산책로도 가까워서 방문 전후로 시간을 낭비하지 않는 느낌입니다. 이런 지리적 특성은 셔츠룸 선택에도 영향을 줘요. 약속 시간보다 조금 일찍 도착해 근처에서 분위기를 예열할 수 있다는 점이 꽤 매력적이거든요.</p>
+ </div>
 
-            <h2 class="content-sub">시간대별로 달라지는 분위기</h2>
-            <p>이른 저녁, 그러니까 7시에서 8시 사이에는 대부분의 공간이 웜업 상태예요. 조명도 부드럽고 음악 볼륨도 상대적으로 낮은 편이라 첫 방문자라면 이 시간대를 추천하고 싶어요. 반면 10시 이후가 되면 확실히 텐션이 올라가요. 이때는 좀 더 활동적인 흐름을 원하는 분들이 많고, 공간마다 셔츠룸 특유의 리듬이 빠르게 돌아가기 시작해요.</p>
-            <p>여기서 한 가지 팁을 드리자면, 방문 목적을 먼저 정하고 시간대를 고르는 게 훨씬 수월해요. 예를 들어 조용한 대화와 분위기 위주라면 이른 시간, 적당한 스릴과 템포를 원한다면 늦은 시간이 어울려요. 합정 셔츠룸 모음 정보를 볼 때도 리뷰에서 언급된 시간대를 유심히 보는 편이에요. 같은 공간이라도 시간에 따라 전혀 다른 경험이 되니까요.</p>
+ <h2 class="content-sub">시간대별로 달라지는 분위기</h2>
+ <p>이른 저녁, 그러니까 7시에서 8시 사이에는 대부분의 공간이 웜업 상태예요. 조명도 부드럽고 음악 볼륨도 상대적으로 낮은 편이라 첫 방문자라면 이 시간대를 추천하고 싶어요. 반면 10시 이후가 되면 확실히 텐션이 올라가요. 이때는 좀 더 활동적인 흐름을 원하는 분들이 많고, 공간마다 셔츠룸 특유의 리듬이 빠르게 돌아가기 시작해요.</p>
+ <p>여기서 한 가지 팁을 드리자면, 방문 목적을 먼저 정하고 시간대를 고르는 게 훨씬 수월해요. 예를 들어 조용한 대화와 분위기 위주라면 이른 시간, 적당한 스릴과 템포를 원한다면 늦은 시간이 어울려요. 합정 셔츠룸 모음 정보를 볼 때도 리뷰에서 언급된 시간대를 유심히 보는 편이에요. 같은 공간이라도 시간에 따라 전혀 다른 경험이 되니까요.</p>
 
-            <h2 class="content-sub">인원 구성과 좌석 배치의 상관관계</h2>
-            <p>2인 방문과 4인 방문은 공간 선택에서 확연히 갈려요. 합정 셔츠룸들은 대체로 좌석 간 거리감을 확보하려는 설계가 돋보이는데, 2인일 때는 프라이빗한 부스형이 어울리고 4인 이상이면 살짝 열린 구조의 테이블이 더 편하더라고요. 방문 전에 좌석 배치도를 대강이라도 알면 동선이나 대기 시간을 줄이는 데 도움이 돼요.</p>
-            <p>또 한 가지 고려할 점은 단체 방문 시의 텐션 분배예요. 합정 셔츠룸 모음 중에는 그룹 전용으로 파티션을 조절할 수 있는 곳도 있어서, 인원이 많을 때는 이런 공간을 노리는 게 좋아요. 너무 오픈된 구조면 오히려 집중이 분산되니까, 친한 사람들끼리 편하게 시간을 보내려면 공간의 밀폐감이 중요하거든요.</p>
+ <h2 class="content-sub">인원 구성과 좌석 배치의 상관관계</h2>
+ <p>2인 방문과 4인 방문은 공간 선택에서 확연히 갈려요. 합정 셔츠룸들은 대체로 좌석 간 거리감을 확보하려는 설계가 돋보이는데, 2인일 때는 프라이빗한 부스형이 어울리고 4인 이상이면 살짝 열린 구조의 테이블이 더 편하더라고요. 방문 전에 좌석 배치도를 대강이라도 알면 동선이나 대기 시간을 줄이는 데 도움이 돼요.</p>
+ <p>또 한 가지 고려할 점은 단체 방문 시의 텐션 분배예요. 합정 셔츠룸 모음 중에는 그룹 전용으로 파티션을 조절할 수 있는 곳도 있어서, 인원이 많을 때는 이런 공간을 노리는 게 좋아요. 너무 오픈된 구조면 오히려 집중이 분산되니까, 친한 사람들끼리 편하게 시간을 보내려면 공간의 밀폐감이 중요하거든요.</p>
 
-            <div class="highlight-card">
-                <p style="margin:0; color:#dab27c; font-weight:500;">💡 방문 목적 체크리스트: ① 조용한 대화인가, 리듬 있는 분위기인가 ② 2인 이하인가, 3인 이상인가 ③ 평일인가, 주말인가 ④ 방문 시간대는 이른 저녁인가, 늦은 밤인가 — 이 네 가지를 먼저 정하면 합정 셔츠룸 모음 중 적합한 선택지를 훨씬 빠르게 좁힐 수 있어요.</p>
-            </div>
+ <div class="highlight-card">
+ <p style="margin:0; color:#dab27c; font-weight:500;">💡 방문 목적 체크리스트: ① 조용한 대화인가, 리듬 있는 분위기인가 ② 2인 이하인가, 3인 이상인가 ③ 평일인가, 주말인가 ④ 방문 시간대는 이른 저녁인가, 늦은 밤인가 — 이 네 가지를 먼저 정하면 합정 셔츠룸 모음 중 적합한 선택지를 훨씬 빠르게 좁힐 수 있어요.</p>
+ </div>
 
-            <h2 class="content-sub">음악과 공간의 시너지</h2>
-            <p>합정의 셔츠룸들은 의외로 사운드에 꽤 신경을 쓰는 편이에요. 라운지 감성의 딥하우스나 부드러운 R&B가 주를 이루지만, 어떤 곳은 올드스쿨 힙합이나 90년대 팝을 틀어서 완전히 다른 무드를 만들어내기도 해요. 방문할 공간의 플레이리스트 성향을 미리 알아두면 당일 만족도가 확 올라가요. 음악 취향은 어쩔 수 없이 개인적인 거라서, 이걸 놓치는 분들이 의외로 많더라고요.</p>
-            <p>볼륨 수준도 공간마다 제각각이라서, ‘대화가 가능한 정도’인지를 기준으로 삼으면 좋아요. 합정 셔츠룸 모임 중에는 사운드 시스템이 좋으면서도 볼륨을 과하지 않게 세팅한 곳이 많아서, 음악을 즐기면서도 대화가 끊기지 않는 경험을 선사해요. 이게 사실 은근히 큰 포인트예요.</p>
+ <h2 class="content-sub">음악과 공간의 시너지</h2>
+ <p>합정의 셔츠룸들은 의외로 사운드에 꽤 신경을 쓰는 편이에요. 라운지 감성의 딥하우스나 부드러운 R&B가 주를 이루지만, 어떤 곳은 올드스쿨 힙합이나 90년대 팝을 틀어서 완전히 다른 무드를 만들어내기도 해요. 방문할 공간의 플레이리스트 성향을 미리 알아두면 당일 만족도가 확 올라가요. 음악 취향은 어쩔 수 없이 개인적인 거라서, 이걸 놓치는 분들이 의외로 많더라고요.</p>
+ <p>볼륨 수준도 공간마다 제각각이라서, ‘대화가 가능한 정도’인지를 기준으로 삼으면 좋아요. 합정 셔츠룸 모임 중에는 사운드 시스템이 좋으면서도 볼륨을 과하지 않게 세팅한 곳이 많아서, 음악을 즐기면서도 대화가 끊기지 않는 경험을 선사해요. 이게 사실 은근히 큰 포인트예요.</p>
 
-            <div class="k-side-wn9k">
-                <h2>지역 주차 및 접근성 체크</h2>
-                <p>합정역 인근은 공공 주차장이 몇 곳 있지만, 저녁 시간에는 빠르게 차는 편이에요. 차량으로 올 경우에는 1~2시간 전에 주차 상황을 미리 확인하는 게 좋아요. 대중교통 접근성은 단연코 압도적이라, 지하철 2호선과 6호선이 교차하는 합정역을 이용하면 거의 모든 공간이 도보 7분 안쪽이에요. 버스 노선도 다양해서 늦은 시간까지 이동하기 괜찮아요.</p>
-                <p>방문 후 늦은 시간대에 택시를 잡기도 어렵지 않은 편이에요. 합정 사거리 쪽은 항상 플로가 일정해서, 이동 동선 면에서는 큰 불편함을 느끼지 않을 거예요. 지역 시그널 중에서도 이런 실용 정보는 직접 발로 뛰어야 알 수 있는 부분이니까, 참고하면 좋겠어요.</p>
-            </div>
+ <div class="k-side-wn9k">
+ <h2>지역 주차 및 접근성 체크</h2>
+ <p>합정역 인근은 공공 주차장이 몇 곳 있지만, 저녁 시간에는 빠르게 차는 편이에요. 차량으로 올 경우에는 1~2시간 전에 주차 상황을 미리 확인하는 게 좋아요. 대중교통 접근성은 단연코 압도적이라, 지하철 2호선과 6호선이 교차하는 합정역을 이용하면 거의 모든 공간이 도보 7분 안쪽이에요. 버스 노선도 다양해서 늦은 시간까지 이동하기 괜찮아요.</p>
+ <p>방문 후 늦은 시간대에 택시를 잡기도 어렵지 않은 편이에요. 합정 사거리 쪽은 항상 플로가 일정해서, 이동 동선 면에서는 큰 불편함을 느끼지 않을 거예요. 지역 시그널 중에서도 이런 실용 정보는 직접 발로 뛰어야 알 수 있는 부분이니까, 참고하면 좋겠어요.</p>
+ </div>
 
-            <h2 class="content-sub">계절별로 달라지는 공간 활용도</h2>
-            <p>겨울에는 실내 공간의 온기와 조명이 훨씬 중요한 포인트가 돼요. 합정 셔츠룸들은 대체로 룸 내부의 온도 조절을 섬세하게 해서, 추운 날씨에 들어왔을 때의 안정감이 꽤 좋아요. 반면 여름에는 습도 조절과 냉방이 중요해지는데, 이 부분도 공간별로 차이가 있어서 사전에 확인하는 분들이 늘고 있어요.</p>
-            <p>봄과 가을에는 테라스가 있는 공간이 특별한 인기를 끌어요. 합정에서 테라스 셔츠룸은 숫자가 많지 않지만, 분위기 하나는 끝내주거든요. 날씨 좋은 날 이른 저녁에 방문하면, 합정의 스카이라인을 배경으로 한 시간이 꽤 특별하게 남아요. 방문 전에 날씨를 확인하고 테라스 가능 여부를 체크하는 것도 방법이에요.</p>
+ <h2 class="content-sub">계절별로 달라지는 공간 활용도</h2>
+ <p>겨울에는 실내 공간의 온기와 조명이 훨씬 중요한 포인트가 돼요. 합정 셔츠룸들은 대체로 룸 내부의 온도 조절을 섬세하게 해서, 추운 날씨에 들어왔을 때의 안정감이 꽤 좋아요. 반면 여름에는 습도 조절과 냉방이 중요해지는데, 이 부분도 공간별로 차이가 있어서 사전에 확인하는 분들이 늘고 있어요.</p>
+ <p>봄과 가을에는 테라스가 있는 공간이 특별한 인기를 끌어요. 합정에서 테라스 셔츠룸은 숫자가 많지 않지만, 분위기 하나는 끝내주거든요. 날씨 좋은 날 이른 저녁에 방문하면, 합정의 스카이라인을 배경으로 한 시간이 꽤 특별하게 남아요. 방문 전에 날씨를 확인하고 테라스 가능 여부를 체크하는 것도 방법이에요.</p>
 
-            <p style="margin-top:2.8rem;">이 페이지에서 다룬 정보들은 합정 셔츠룸 모임을 방문하기 전에 마음의 준비를 조금 더 탄탄하게 할 수 있도록 정리한 내용이에요. 어떤 공간을 고를지, 몇 시에 갈지, 누구와 함께일지에 따라 전혀 다른 이야기가 되니까요. 필요하다면 이 정보를 바탕으로 자신만의 체크리스트를 만들어보는 것도 좋겠어요. 충분히 알고 방문하는 것만으로도 그 시간은 훨씬 더 만족스러울 테니까요.</p>
-        </main>
+ <p style="margin-top:2.8rem;">이 페이지에서 다룬 정보들은 합정 셔츠룸 모임을 방문하기 전에 마음의 준비를 조금 더 탄탄하게 할 수 있도록 정리한 내용이에요. 어떤 공간을 고를지, 몇 시에 갈지, 누구와 함께일지에 따라 전혀 다른 이야기가 되니까요. 필요하다면 이 정보를 바탕으로 자신만의 체크리스트를 만들어보는 것도 좋겠어요. 충분히 알고 방문하는 것만으로도 그 시간은 훨씬 더 만족스러울 테니까요.</p>
+ </main>
 
-        <footer class="t-foot-efzf">
-            © 2025 합정 리뷰 노트 — 모든 정보는 방문 경험을 바탕으로 정리되었습니다.
-        </footer>
-    </div>
+ <footer class="t-foot-efzf">
+ © 2025 합정 리뷰 노트 — 모든 정보는 방문 경험을 바탕으로 정리되었습니다.
+ </footer>
+ </div>
 </body>
 </html>
